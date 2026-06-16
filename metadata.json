@@ -1,0 +1,6 @@
+{
+  "name": "Nexora Studio",
+  "description": "A premium web design and development agency website with a lightweight integrated admin dashboard CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
